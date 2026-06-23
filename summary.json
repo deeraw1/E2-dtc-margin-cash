@@ -1,0 +1,15 @@
+{
+  "blended_gross_margin": 0.7104,
+  "true_contribution_margin": 0.1951,
+  "margin_hiding_pts": 0.5153,
+  "total_revenue": 2111800,
+  "cash_start": 90.0,
+  "cash_trough": -65.0,
+  "cash_trough_week": 7,
+  "peak_drawdown": 155.0,
+  "reprice_or_cut_candidates": [
+    "Travel Mini",
+    "Accessory",
+    "New Launch"
+  ]
+}
